@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* design tokens */
+:root{
+  --green: #B9FF66;
+  --dark: #191A23;
+  --light: #F3F3F3;
+  --card-radius: 28px;
+}
+
+/* base font */
+body {
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--dark);
+  background: #fff;
+}
+
+/* small helpers used by components */
+.card-border {
+  border-radius: var(--card-radius);
+  border: 2px solid rgba(25,26,35,0.08);
+}
+.section-label {
+  background: var(--green);
+  color: var(--dark);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  display:inline-block;
+}
+.btn-dark {
+  background: var(--dark);
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 0 rgba(25,26,35,0.95);
+}
+.text-3xl {
+  background: var(--green);
+  color: var(--dark);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  display:inline-block;
+}
+.text-xll {
+  background: var(--green);
+  color: var(--dark);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  display:inline-block;
+}
+.text-xlm{
+  background-color: white;
+  
+}
